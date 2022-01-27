@@ -7,7 +7,7 @@ Index:
 	- [Necessary Knowledge](Coding-Guide#necessaryKnowledge)
 	- [Code Samples](Coding-Guide#codeSamples)
 	- [Memory](Coding-Guide#memory)
-- [How to use NUGGET](NUGGET)
+- [How to use NUGGET](NUGGET#how-to-use-nugget)
 	- [How to load Programs into RAM (load)](How-to-use-NUGGET#how-to-load-programs-into-ram)
 	- [Built-in Assembler (ASM)](How-to-use-NUGGET#built-in-assembler)
 # Basics
