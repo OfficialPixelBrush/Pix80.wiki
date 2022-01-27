@@ -2,10 +2,10 @@ The Pix80 is a simple Computer designed to be assembled, understood and programm
 
 Index:
 - [Basics](#basics)
-- [Coding Guide](Coding Guide)
-	- [Necessary Knowledge](Coding Guide#necessaryKnowledge)
-	- [Code Samples](Coding Guide#codeSamples)
-	- [Memory](Coding Guide#memory)
+- [Coding Guide](Coding-Guide)
+	- [Necessary Knowledge](Coding-Guide#necessaryKnowledge)
+	- [Code Samples](Coding-Guide#codeSamples)
+	- [Memory](Coding-Guide#memory)
 - [Peripherals](#peripherals)
 # Basics
 The Pix80, in it's most basic configuration, consists of the following components: 
