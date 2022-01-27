@@ -2,7 +2,7 @@ The Pix80 is a simple Computer designed to be assembled, understood and programm
 
 Index:
 - [Basics](#basics)
-- Coding Guide
+- [Coding Guide](codingGuide)
 	- [Necessary Knowledge](codingGuide/necessaryKnowledge)
 	- [Code Samples](codingGuide/codeSamples)
 	- [Memory](codingGuide/Memory)
