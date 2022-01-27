@@ -2,11 +2,14 @@ The Pix80 is a simple Computer designed to be assembled, understood and programm
 
 Index:
 - [Basics](#basics)
+- [Peripherals](#peripherals)
 - [Coding Guide](Coding-Guide)
 	- [Necessary Knowledge](Coding-Guide#necessaryKnowledge)
 	- [Code Samples](Coding-Guide#codeSamples)
 	- [Memory](Coding-Guide#memory)
-- [Peripherals](#peripherals)
+- [How to use NUGGET]
+	- [How to load Programs into RAM (load)](How-to-use-NUGGET#how-to-load-programs-into-ram)
+	- [Built-in Assembler (ASM)](How-to-use-NUGGET#built-in-assembler)
 # Basics
 The Pix80, in it's most basic configuration, consists of the following components: 
 - Zilog Z80-compatible CPU
