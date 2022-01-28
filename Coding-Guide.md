@@ -1,8 +1,13 @@
 # Necessary Knowledge
-(tba)
+You'll need to know the basics of reading & writing Z80 Assembly, and while there are lots of resources for Programming it online, I think the best way to learn it is by just playing around with it to see what everything does!
+Here's the pages I reference the most.
+- [Z80 instruction set-  ClrHome](https://clrhome.org/table/)
+- [Z80 CPU User Manual](http://www.zilog.com/docs/z80/um0080.pdf)
+
+(Another useful skill would be ability to be able to read Hexadecimal and Binary Values, but this isn't a necessity.)
 
 # Code Samples
-(tba)
+Proper examples tbh, best to check the IO and MATH folders in the repo.
 
 # Memory
 - [Basic Memory Map](#basic-memory-map)
