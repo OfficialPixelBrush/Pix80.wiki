@@ -7,7 +7,7 @@ Here's the pages I reference the most.
 (Another useful skill would be ability to read Hexadecimal and Binary Values, but this isn't a necessity.)
 
 # Code Samples
-Proper examples tbh, best to check the IO and MATH folders in the repo.
+Proper examples tba, best to check the IO and MATH folders in the repo.
 
 # Memory
 - [Basic Memory Map](#basic-memory-map)
