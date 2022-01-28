@@ -4,7 +4,7 @@ Here's the pages I reference the most.
 - [Z80 instruction set-  ClrHome](https://clrhome.org/table/)
 - [Z80 CPU User Manual](http://www.zilog.com/docs/z80/um0080.pdf)
 
-(Another useful skill would be ability to be able to read Hexadecimal and Binary Values, but this isn't a necessity.)
+(Another useful skill would be ability to read Hexadecimal and Binary Values, but this isn't a necessity.)
 
 # Code Samples
 Proper examples tbh, best to check the IO and MATH folders in the repo.
