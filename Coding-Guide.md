@@ -37,7 +37,7 @@ the brackets are simply delimiters
 Regular amount of Memory:
 [-]
 
-Extended Memory (split into 32kB chunks for clarity):
+Extended Memory (split into 32 64 kilobyte chunks for clarity):
 [--------------------------------]
 [--------------------------------]
 [--------------------------------]
