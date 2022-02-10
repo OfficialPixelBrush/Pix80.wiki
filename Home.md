@@ -22,10 +22,9 @@ Currently known/planned Peripherlas are:
 - 20x4 Character LCD, the primary Output of the Computer
 - PS/2 Keyboard Port, the primary Input of the Computer
 - RS232 Serial Port, used to send and receive Serial Data for loading and saving programs, or possibly Accessories like Computer Mice
-- The S.A.U.C.E, a 256 Color, 192x144 Graphics Card with a VGA output
-	- Screen Augumented User Computer Extension
-- The F.L.O.O.F.I., a 8 Voice Soundcard
-	- Fully Lo-Fi Oscillation Operation Frequency Irritator
-- A Real-Time Clock (valid up until 2100)
-- A simple 8-Bit Timer (256 Hz Clock) 
-# 
+
+Theoretical Peripherals, not yet confirmed to even be possible:
+- A 256 Color, 192x144 Graphics Card with a VGA output
+- A 8 Voice Soundcard
+- A Real-Time Clock
+- A simple 16-Bit Timer (~65536Hz Clock) 
