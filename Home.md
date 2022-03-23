@@ -7,10 +7,8 @@ Index:
 	- [Necessary Knowledge](Coding-Guide#necessaryKnowledge)
 	- [Code Samples](Coding-Guide#codeSamples)
 	- [Memory](Coding-Guide#memory)
-- [How to use NUGGET](How-to-use-NUGGET)
-	- [What is NUGGET](How-to-use-NUGGET#what-is-nugget)
-	- [How to load Programs into RAM (load)](How-to-use-NUGGET#how-to-load-programs-into-ram)
-	- [Built-in Assembler (ASM)](How-to-use-NUGGET#built-in-assembler)
+- [Current Features](Current-Features)
+
 # Basics
 The Pix80, in it's most basic configuration, consists of the following components: 
 - Zilog Z80-compatible CPU
