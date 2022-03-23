@@ -10,7 +10,7 @@ Another useful skill would be ability to read Hexadecimal and Binary Values, but
 ### printLCD
 A simple "Hello, world!" Program, perfect for testing the 20x4 Character LCD.
 
-[Assembly File](https://github.com/OfficialPixelBrush/Pix80/blob/main/IO/printLCD.ASM) - [Binary File](https://github.com/OfficialPixelBrush/Pix80/blob/main/IO/printLCD.BIN)
+[Assembly File](https://github.com/OfficialPixelBrush/Pix80/blob/main/IO/printLCD.asm) - [Binary File](https://github.com/OfficialPixelBrush/Pix80/blob/main/IO/printLCD.BIN)
 
 ### REDPANDA
 A simple Program that displays a spinning, monochrome Red Panda on the left side of the display, explaiming "Hello, world!"
