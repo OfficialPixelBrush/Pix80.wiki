@@ -18,12 +18,12 @@ The Pix80, in it's most basic configuration, consists of the following component
 - 32 kilobytes of RAM, enough to contain a few simple programs or similar
 
 # Peripherals
-Currently known/planned Peripherlas are:
+Currently known/planned Peripherals are:
 - 20x4 Character LCD, the primary Output of the Computer
 - PS/2 Keyboard Port, the primary Input of the Computer
-- RS232 Serial Port, used to send and receive Serial Data for loading and saving programs, or possibly Accessories like Computer Mice
 
 Theoretical Peripherals, not yet confirmed to even be possible:
+- RS232 Serial Port, used to send and receive Serial Data for loading and saving programs, or possibly Accessories like Computer Mice
 - A 256 Color, 192x144 Graphics Card with a VGA output
 - A 8 Voice Soundcard
 - A Real-Time Clock
