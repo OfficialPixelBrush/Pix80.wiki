@@ -43,6 +43,7 @@ The Default Memory Map of the Pix80 is extremely simplistic, simply splitting th
 ```
 
 ### Accessing Extended Memory
+## Warning: Still in development! 
 
 Extended Memory can be accessed through Device (tba), allowing all the available memory to be swapped out on demand.
 Device (tba) is an 8-Bit Register, essentially extending the 16-Bit Address range of the Z80 (64 kilobytes) to 24-Bits (16 megabytes).
