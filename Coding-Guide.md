@@ -27,10 +27,9 @@ A version of the classic Commodore Basic Program `10 PRINT CHR$(205.5+RND(1)); :
 It utilizes the 20x4 Character LCD.
 
 # Memory
-- [Basic Memory Map](#basic-memory-map)
-- [Accessing Extended Memory](#accessing-extended-memory)
+- [Memory Map](#memory-map)
 
-### Basic Memory Map
+### Memory Map
 The Default Memory Map of the Pix80 is extremely simplistic, simply splitting the RAM and ROM space in half.
 
 ```text
@@ -42,29 +41,9 @@ The Default Memory Map of the Pix80 is extremely simplistic, simply splitting th
 
 ```
 
-### Accessing Extended Memory
-## Warning: Still in development! 
+### I/O
+I/O is implemented using a simple, but efficient system, utilizing Address Pins A0-A3 to address I/O Devices, theoretically allowing up to 16 Devices.
 
-Extended Memory can be accessed through Device (tba), allowing all the available memory to be swapped out on demand.
-Device (tba) is an 8-Bit Register, essentially extending the 16-Bit Address range of the Z80 (64 kilobytes) to 24-Bits (16 megabytes).
+A0 is used as a simple toggle. For instance, on the Character LCD it's used to switch between Instruction Mode and Data Mode.
 
-```text
-One dash represents 64 kilobytes,
-the brackets are simply delimiters
-
-Regular amount of Memory:
-[-]
-
-Extended Memory (split into 32 64 kilobyte chunks for clarity):
-[--------------------------------]
-[--------------------------------]
-[--------------------------------]
-[--------------------------------]
-[--------------------------------]
-[--------------------------------]
-[--------------------------------]
-[--------------------------------]
-```
-
-It can simply be set by sending an `OUT` Instruction its way.
-Its current value can be read using an `IN` instruction.
+A1-A3 actually switch between different Devices, on the Character LCD it is connected to the Enable Pin.
