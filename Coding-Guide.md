@@ -7,22 +7,11 @@ Here's the pages I reference the most.
 Another useful skill would be ability to read Hexadecimal and Binary Values, but this isn't a necessity.
 
 # Code Samples
-### printLCD
-A simple "Hello, world!" Program, perfect for testing the 20x4 Character LCD.
-
-[Assembly File](https://github.com/OfficialPixelBrush/Pix80/blob/main/IO/printLCD.asm) - [Binary File](https://github.com/OfficialPixelBrush/Pix80/blob/main/IO/printLCD.BIN)
-
+Note: These Code samples can become outdated very quickly as the Pix80 evolves
 ### REDPANDA
 A simple Program that displays a spinning, monochrome Red Panda on the left side of the display, explaiming "Hello, world!"
 
 [Assembly File](https://github.com/OfficialPixelBrush/Pix80/blob/main/MISC/REDPANDA.ASM) - [Binary File](https://github.com/OfficialPixelBrush/Pix80/blob/main/MISC/REDPANDA.BIN)
-
-It utilizes the 20x4 Character LCD.
-
-### 10PRINT
-A version of the classic Commodore Basic Program `10 PRINT CHR$(205.5+RND(1)); : GOTO 10`, remade for the Pix80.
-
-[Assembly File](https://github.com/OfficialPixelBrush/Pix80/blob/main/MISC/10PRINT.ASM) - [Binary File](https://github.com/OfficialPixelBrush/Pix80/blob/main/MISC/10PRINT.BIN)
 
 It utilizes the 20x4 Character LCD.
 
