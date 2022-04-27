@@ -1,4 +1,4 @@
-### All of this can change at any moment! Features, Devices or *anything* can be cut, changed or removed without prior notice!
+All of this can change at any moment! Features, Devices or *anything* can be cut, changed or removed without prior notice!
 
 The Pix80 is a simple Computer designed to be assembled, understood and programmed by a singular person, with as few parts as possible.
 
