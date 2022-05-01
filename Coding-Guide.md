@@ -36,3 +36,13 @@ I/O is implemented using a simple, but efficient system, utilizing Address Pins 
 A0 is used as a simple toggle. For instance, on the Character LCD it's used to switch between Instruction Mode and Data Mode.
 
 A1-A3 actually switch between different Devices, on the Character LCD it is connected to the Enable Pin.
+
+```text
+       _______
+A3 ---|       |=== =
+A2 ---| Demux |=== =
+A1 ---|       |=== =
+      |_______|=== =
+A0 --------------- -
+
+```
