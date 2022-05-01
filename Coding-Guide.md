@@ -16,8 +16,6 @@ A simple Program that displays a spinning, monochrome Red Panda on the left side
 It utilizes the 20x4 Character LCD.
 
 # Memory
-- [Memory Map](#memory-map)
-
 ### Memory Map
 The Default Memory Map of the Pix80 is extremely simplistic, simply splitting the RAM and ROM space in half.
 
