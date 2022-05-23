@@ -25,6 +25,6 @@ Currently known/planned Peripherals are:
 Theoretical Peripherals, not yet confirmed to even be possible:
 - RS232 Serial Port, used to send and receive Serial Data for loading and saving programs, or possibly Accessories like Computer Mice
 - A 256 Color, 192x144 Graphics Card with a VGA output
-- A 8 Voice Soundcard
+- A 6 Voice Soundcard
 - A Real-Time Clock
 - A simple 16-Bit Timer (~65536Hz Clock) 
