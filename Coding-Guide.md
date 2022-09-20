@@ -22,7 +22,8 @@ For accessing Extended Memory, the lower half of RAM can be banked, allowing acc
 
 ### Default Memory Map
 ```text
- 0x0000 - 0x7FFF 0x8000 - 0xFFFF
+ 0x0000-         0x8000-
+ 0x7FFF          0xFFFF
  _______________________________
 |       |       |       |       |
 |  ROM  |  ROM  |  RAM  |  RAM  |
