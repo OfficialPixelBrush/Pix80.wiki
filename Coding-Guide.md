@@ -18,14 +18,29 @@ It utilizes the 20x4 Character LCD.
 # Memory
 ### Memory Map
 The Default Memory Map of the Pix80 is extremely simplistic, simply splitting the RAM and ROM space in half.
+For accessing Extended Memory, the lower half of RAM can be banked.
 
+### Default Memory Map
 ```text
  0x0000 - 0x7FFF 0x8000 - 0xFFFF
  _______________________________
-|               |               |
-|      ROM      |      RAM      |
-|_______________|_______________|
-
+|       |       |       |       |
+|  ROM  |  ROM  |  RAM  |  RAM  |
+|_______|_______|_______|_______|
+```
+### Extended Memory Map
+```text
+ 0x0000-         0x8000- 0xC000-
+ 0x7FFF          0xBFFF  0xFFFF
+ _______________________________
+|       |       |       |       |
+|  ROM  |  ROM  |  RAM  |  RAM  |
+|_______|_______|_______|_______|
+                |       |
+        Bank #1 |  RAM  |
+                |_______|
+                |       |
+        Bank #n :       :
 ```
 
 ### I/O
