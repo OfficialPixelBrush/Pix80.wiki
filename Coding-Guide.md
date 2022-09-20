@@ -29,18 +29,22 @@ The Default Memory Map of the Pix80 is extremely simplistic, simply splitting th
 ```
 
 ### I/O
-I/O is implemented using a simple, but efficient system, utilizing Address Pins A0-A3 to address I/O Devices, theoretically allowing up to 16 Devices.
+I/O is implemented using a simple, but efficient system, utilizing Address Pins A0-A3 to address I/O Devices, theoretically allowing 16 or more Devices.
 
-A0 is used as a simple toggle. For instance, on the Character LCD it's used to switch between Instruction Mode and Data Mode.
+A4-A0 can be used for whatever the relevant Software/Hardware desires, be it diferent Memory Banks or Sub-Devices.
 
-A1-A3 actually switch between different Devices, on the Character LCD it is connected to the Enable Pin.
+A5-A7 switch between different Main Devices.
 
 ```text
        _______
-A3 ---|       |=== =
-A2 ---| Demux |=== =
-A1 ---|       |=== =
+A7 ---|       |=== =
+A6 ---| Demux |=== =
+A5 ---|       |=== =
       |_______|=== =
+A4 --------------- -
+A3 --------------- -
+A2 --------------- -
+A1 --------------- -
 A0 --------------- -
 
 ```
