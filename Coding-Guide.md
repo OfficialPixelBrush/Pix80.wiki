@@ -17,8 +17,8 @@ It utilizes the 20x4 Character LCD.
 
 # Memory
 ### Memory Map
-The Default Memory Map of the Pix80 is extremely simplistic, simply splitting the RAM and ROM space in half.
-For accessing Extended Memory, the lower half of RAM can be banked.
+The Default Memory Map of the Pix80 is extremely simplistic, simply splitting the RAM and ROM space in half, giving access to 32kB of ROM and 32kB of RAM.
+For accessing Extended Memory, the lower half of RAM can be banked, allowing access to, for example, more I/O Devices, Graphics, or General Memory.
 
 ### Default Memory Map
 ```text
@@ -28,7 +28,7 @@ For accessing Extended Memory, the lower half of RAM can be banked.
 |  ROM  |  ROM  |  RAM  |  RAM  |
 |_______|_______|_______|_______|
 ```
-### Extended Memory Map
+### Example Extended Memory Map
 ```text
  0x0000-         0x8000- 0xC000-
  0x7FFF          0xBFFF  0xFFFF
@@ -44,9 +44,9 @@ For accessing Extended Memory, the lower half of RAM can be banked.
 ```
 
 ### I/O
-I/O is implemented using a simple, but efficient system, utilizing Address Pins A0-A3 to address I/O Devices, theoretically allowing 16 or more Devices.
+I/O is implemented using a simple, but efficient system, utilizing Address Pins A5-A7 to address I/O Devices, theoretically allowing 16 or more Devices.
 
-A4-A0 can be used for whatever the relevant Software/Hardware desires, be it diferent Memory Banks or Sub-Devices.
+A4-A0 can be used for whatever the relevant Software/Hardware desires, be it different Memory Banks or Sub-Devices.
 
 A5-A7 switch between different Main Devices.
 
