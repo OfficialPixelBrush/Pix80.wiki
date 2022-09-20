@@ -18,6 +18,7 @@ It utilizes the 20x4 Character LCD.
 # Memory
 ### Memory Map
 The Default Memory Map of the Pix80 is extremely simplistic, simply splitting the RAM and ROM space in half, giving access to 32kB of ROM and 32kB of RAM.
+
 For accessing Extended Memory, the lower half of RAM can be banked, allowing access to, for example, more I/O Devices, Graphics, or General Memory.
 
 ### Default Memory Map
