@@ -32,7 +32,7 @@ More on Extended Memory is under [Extended Memory](#extended-memory)
 |_______|_______|_______|_______|
 ```
 
-# Extended Memory
+## Extended Memory
 Extended Memory allows the Pix80 to access more memory than is usually available to a Z80.
 This is made possible by using Memory Banks, where one Bank is 16kB big.
 
