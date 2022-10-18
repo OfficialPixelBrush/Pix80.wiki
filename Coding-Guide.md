@@ -77,7 +77,7 @@ while EXPJMP, A15 and A14 are **active high**.
         Bank #n :       :
 ```
 
-### I/O
+# I/O
 I/O is implemented using a simple, but efficient system, utilizing Address Pins A5-A7 to address I/O Devices, theoretically allowing 16 or more Devices.
 
 A4-A0 can be used for whatever the relevant Software/Hardware desires, be it different Memory Banks or Sub-Devices.
